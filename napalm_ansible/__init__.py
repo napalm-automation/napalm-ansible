@@ -1,7 +1,11 @@
 from __future__ import unicode_literals, print_function
 import os
 import ansible
-from distutils.version import LooseVersion
+
+try:
+    from ansible.module_utils.compat.version import LooseVersion
+except ImportError:  # Older Ansible versions
+    from distutils.version import LooseVersion
 
 message = """
 To ensure Ansible can use the NAPALM modules you will have
