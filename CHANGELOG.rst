@@ -1,5 +1,6 @@
 develop
 =======
+    - Prefer Ansible's version comparison helper to support Python 3.12+ without distutils.
     - Provide diff in napalm_install_config in ``result.diff`` instead
       of ``result.msg``.
     - Drop support of Python 2.7
